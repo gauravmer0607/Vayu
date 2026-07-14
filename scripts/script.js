@@ -7,3 +7,5 @@ function scrollToCards(){ document.getElementById('explore').scrollIntoView({
 function goExplore(){
    window.location.href='explore.html'; 
 }
+
+console.log("AI review test");
